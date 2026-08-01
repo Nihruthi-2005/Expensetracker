@@ -1,0 +1,13 @@
+# Personal Expense Tracker - Requirements
+#
+# This project uses ONLY the Python standard library:
+#   - sqlite3 (built-in)  -> database
+#   - tkinter (built-in)  -> GUI
+#
+# No external/third-party packages are required.
+# Tkinter ships with most standard Python installations on Windows and macOS.
+# On Linux, you may need to install it separately, e.g.:
+#   sudo apt-get install python3-tk
+#
+# Minimum recommended version:
+python_requires: ">=3.8"
