@@ -97,7 +97,7 @@ class ReportsWindow:
         card.grid(row=0, column=column, padx=10)
 
         ttk.Label(card, text=label_text, font=("Segoe UI", 9)).pack()
-        value_label = ttk.Label(card, text="$0.00", font=("Segoe UI", 13, "bold"))
+        value_label = ttk.Label(card, text="₹0.00", font=("Segoe UI", 13, "bold"))
         value_label.pack(pady=(5, 0))
         return value_label
 

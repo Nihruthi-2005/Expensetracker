@@ -117,8 +117,8 @@ def clear_treeview(tree):
 
 
 def format_currency(amount):
-    """Format a number as a currency string, e.g. 1234.5 -> '$1,234.50'."""
+    """Format a number as Indian Rupees."""
     try:
-        return f"${float(amount):,.2f}"
+        return f"₹{float(amount):,.2f}"
     except (ValueError, TypeError):
-        return "$0.00"
+        return "₹0.00"

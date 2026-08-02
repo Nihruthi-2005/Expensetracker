@@ -212,7 +212,7 @@ class IncomeWindow:
 
         self.edit_amount.delete(0, tk.END)
         # Strip the $ and commas back out for editing
-        raw_amount = str(amount_display).replace("$", "").replace(",", "")
+        raw_amount = str(amount_display).replace("₹", "").replace(",", "")
         self.edit_amount.insert(0, raw_amount)
 
         self.edit_date.delete(0, tk.END)
